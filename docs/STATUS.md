@@ -1,15 +1,15 @@
-# The Choppa Status
+# The Choppa v1 status archive
 
-This file is the working baseline for the current project state. It exists so the repo stops relying on scattered chat memory, because apparently civilization requires labels.
+> This June 2026 snapshot covers [The Choppa v1 at 5e0c359](https://github.com/bearicide/the-choppa/tree/5e0c359ac94d4a471a9510f16b6fa558001c6f11). The original site now redirects to [The Choppa 2](https://bearicide.github.io/the-choppa-2/). The findings below apply only to that snapshot.
 
 ## Links
 
-- Live: https://bearicide.github.io/the-choppa/
+- [Current player](https://bearicide.github.io/the-choppa-2/)
 - Repo: https://github.com/bearicide/the-choppa
 - Issues: https://github.com/bearicide/the-choppa/issues
 - Actions: https://github.com/bearicide/the-choppa/actions
 
-## Current baseline
+## June baseline
 
 - Loop mode works.
 - Global phase lock is implemented.
@@ -23,16 +23,16 @@ This file is the working baseline for the current project state. It exists so th
 ## Completed steps
 
 1. Repo Wash: complete.
-2. Audio-path audit: documented in `docs/AUDIO_PATH_AUDIT.md`.
+2. Audio-path audit: documented in [Audio path audit](AUDIO_PATH_AUDIT.md).
 
-## Current priority order
+## Priorities at the time
 
 1. Audio-path fix pass
 2. LED feedback
 3. Chop Mode
 4. UI cleanup
 
-## Active audio audit findings
+## Audio audit findings
 
 - Stop active playback before replacing the global loaded buffer.
 - Make MIDI pad hits initialize/resume audio like pointer and keyboard hits.

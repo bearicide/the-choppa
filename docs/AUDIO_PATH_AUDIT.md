@@ -1,4 +1,6 @@
-# Audio Path Audit
+# The Choppa v1 audio path audit
+
+> This June 2026 snapshot covers [The Choppa v1 at 5e0c359](https://github.com/bearicide/the-choppa/tree/5e0c359ac94d4a471a9510f16b6fa558001c6f11). The original site now redirects to [The Choppa 2](https://bearicide.github.io/the-choppa-2/). The findings below apply only to that snapshot.
 
 Step 2 audit target: trace every way The Choppa can make sound before changing audio behavior. No runtime code changes belong in this document-only pass.
 
